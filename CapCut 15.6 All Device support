@@ -2,13 +2,13 @@
   {
     "appName": "CapCut",
     "packageName": "com.lemon.lvoverseas",
-    "versionCode": 17400300,
+    "versionCode": 15600100,
     "updateUrl": "https://t.me/ABEZOFFICIAL",
-    "title": "App Has Expired",
+    "title": "App Has Expired Download 18.9",
     "description": "Your app version is too old and no longer supported. Please update to the latest version.",
     "isForce": true,
     "isExpired": true,
-    "expiryDate": "2020-09-01",
+    "expiryDate": "2030-09-01",
     "closeButtonText": "Cancel",
     "updateButtonText": "Get Update"
   }
